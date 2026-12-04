@@ -7,3 +7,4 @@ dist/
 !.env.example
 !.dev.vars.example
 .DS_Store
+__pycache__/
